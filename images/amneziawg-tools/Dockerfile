@@ -1,4 +1,4 @@
-FROM alpine:3.24.4 AS build
+FROM alpine:3.25.0 AS build
 
 RUN apk add --no-cache build-base git linux-headers
 
