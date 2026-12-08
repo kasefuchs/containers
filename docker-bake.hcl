@@ -41,7 +41,8 @@ group "default" {
     "pebble",
     "usque",
     "k8s-ci",
-    "envsubst"
+    "envsubst",
+    "renovate"
   ]
 }
 
@@ -57,7 +58,8 @@ target "image" {
       { name = "pebble", version = "pebble" },
       { name = "usque", version = "usque" },
       { name = "k8s-ci", version = "alpine-k8s" },
-      { name = "envsubst", version = "gettext-envsubst" }
+      { name = "envsubst", version = "gettext-envsubst" },
+      { name = "renovate", version = "renovate" }
     ]
   }
   tags       = tags(i.name, versions[i.version])

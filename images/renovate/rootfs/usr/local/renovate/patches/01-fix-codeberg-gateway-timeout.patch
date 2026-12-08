@@ -1,0 +1,10 @@
+# Based on https://github.com/renovatebot/renovate/discussions/47864#discussioncomment-19834077
+--- a/dist/modules/platform/gitea/pr-cache.js
++++ b/dist/modules/platform/gitea/pr-cache.js
+@@ -85,5 +85,5 @@
+ 			state: "all",
+ 			sort: "recentupdate",
+-			limit: this.items.length ? 20 : 100,
++			limit: this.items.length ? 10 : 25,
+ 			...this.ignorePrAuthor ? {} : { poster: this.author }
+ 		});
