@@ -27,4 +27,4 @@ pebble: "1.32.2"
 usque: "4.2.1"
 
 # renovate: datasource=github-releases depName=renovatebot/renovate
-renovate: "45.22.0"
+renovate: "45.30.6"
