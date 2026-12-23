@@ -24,7 +24,7 @@ paperless-ngx: "3.2.1"
 pebble: "1.32.2"
 
 # renovate: datasource=github-releases depName=Diniboy1123/usque
-usque: "4.2.1"
+usque: "5.0.0"
 
 # renovate: datasource=github-releases depName=renovatebot/renovate
 renovate: "45.22.0"
